@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thư viện số - GV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-700 text-white p-6 shadow-lg">
+    <h1 class="text-3xl font-bold">📚 Thư viện số</h1>
+    <p class="text-lg">Chia sẻ bài giảng, hình ảnh & video cho sinh viên</p>
+  </header>
+
+  <!-- Menu -->
+  <nav class="bg-white shadow p-4 flex gap-6">
+    <a href="#baigiang" class="hover:text-blue-600">Bài giảng</a>
+    <a href="#hinhanh" class="hover:text-blue-600">Sơ đồ & Hình ảnh</a>
+    <a href="#video" class="hover:text-blue-600">Video</a>
+    <a href="#lienhe" class="hover:text-blue-600">Liên hệ</a>
+  </nav>
+
+  <!-- Nội dung -->
+  <main class="p-6">
+
+    <!-- Bài giảng -->
+    <section id="baigiang" class="mb-10">
+      <h2 class="text-2xl font-bold mb-4">📘 Bài giảng</h2>
+      <ul class="list-disc pl-6">
+        <li><a href="baigiang1.pdf" class="text-blue-600">Bài giảng 1: Giải phẫu học</a></li>
+        <li><a href="baigiang2.pdf" class="text-blue-600">Bài giảng 2: Sinh lý học</a></li>
+      </ul>
+    </section>
+
+    <!-- Hình ảnh -->
+    <section id="hinhanh" class="mb-10">
+      <h2 class="text-2xl font-bold mb-4">🖼️ Sơ đồ & Hình ảnh</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="sodo1.jpg" alt="Sơ đồ 1" class="rounded-lg shadow">
+        <img src="sodo2.jpg" alt="Sơ đồ 2" class="rounded-lg shadow">
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="mb-10">
+      <h2 class="text-2xl font-bold mb-4">🎥 Video</h2>
+      <div class="aspect-w-16 aspect-h-9">
+        <iframe class="w-full h-64 rounded-lg shadow"
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          title="Video bài giảng"
+          frameborder="0"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="lienhe">
+      <h2 class="text-2xl font-bold mb-4">📩 Liên hệ</h2>
+      <p>Email: <a href="mailto:thayco@example.com" class="text-blue-600">thayco@example.com</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-200 p-4 text-center mt-10">
+    © 2025 Thư viện số - GV
+  </footer>
+
+</body>
+</html>
